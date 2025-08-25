@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root{
+            
+            --clr-main-color: rgb(20, 40, 80);
+            --clr-white-main: white;
+        }
+        .grid{
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            /* gap: 20px; */
+        }
+        .grid > div{
+            background: var(--clr-main-color);
+            color: var(--clr-white-main);
+            border: 2px solid white;
+            text-align: center;
+            padding: 2opx;
+        }
+        .item_2{
+            grid-column-start: 1;
+            grid-column-end: 4;
+        }
+        .item_4{
+            grid-row-start: 2;
+            grid-row-end: 4;
+        }
+    </style>
+</head>
+<body>
+    <!-- parent -->
+     <div class="parent">
+        <div class="grid">
+            <div>1</div>
+            <div class="item_2">2</div>
+            <div>3</div>
+            <div class="item_4">4</div>
+            <div>5</div>
+            <div>6</div>
+            <div>7</div>
+        </div>
+     </div>
+</body>
+</html>

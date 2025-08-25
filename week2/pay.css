@@ -1,0 +1,62 @@
+*{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.navs{
+    background: white;
+    display: inline-flex;
+    width: 100%;
+    
+}
+.logo{
+    display: inline-flex;
+    position: relative;
+    left: 50%;
+}
+
+
+.nav-links{
+    padding: 10px;
+    position: relative;
+}
+.nav-links ul{
+    display: inline-flex;
+    list-style-type: none;
+}
+.nav-links ul li button{
+    border-color: blue;
+    border-radius: 38px;
+    color: blue;
+}
+.ad{
+    background: linear-gradient(rgb(50, 100, 100, 0.7)), url(/week2/images/e07bc80814dec8fb997e1521ac48cc6d.jpg) no-repeat center/cover;
+    color: white;
+    height: 260px;
+    text-align: center;
+}
+.space{
+    text-align: center;
+    color: rgb(54, 54, 54);
+    font-size: 20px;
+    font-weight: 100;
+}
+.buy{
+    display: inline-flex;
+}
+
+.buy p{
+    font-size: 14px;
+}
+.git{
+   text-decoration: solid black;
+    
+}
+.buy > div{
+    margin: 0 10px;
+}
+.buy > div button{
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    border: 2px solid rgb(133, 131, 131);
+}

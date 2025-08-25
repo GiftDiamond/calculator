@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h2>Scope variables</h2>
+
+</body>
+
+<script>
+    // global variables
+    let age = 55;
+    let name = "favour";
+    let colour = "black";
+    console.log(name, age);
+
+    // local variables
+    const read = () => {
+        let username = "tomus";
+        let email ="@gmail.com";
+        let object = {
+            name: 'james',
+            object: 'pen'
+        };
+        checkdata(object);
+        // console.log(name, age);
+    };
+
+    const checkdata = (object) => {
+        console.log(object);
+    }
+        read();
+//     console.log(email);
+//     console.log(object);
+
+    const greeting = (mesage, greet) => {
+        return `${mesage}: ${greet}`
+    };
+    let user
+</script>
+
+</html>

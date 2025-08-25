@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background: url(/images/1711729033959.jpg) no-repeat center/cover;
+        }
+        h3{
+            text-align: center;
+            margin-top: 300px;
+            color: whitesmoke;
+        }
+        .clock-items{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            /* margin: 300px 0; */
+        }
+        #temp{
+            background: white;
+            color: black;
+            padding: 4px 20px;
+            margin-left: 20px;
+            border-radius: 5px;
+        }
+        #tempo{
+            background: white;
+            color: black;
+            padding: 4px 25px;
+            margin-left: 15px;
+            border-radius: 5px;
+        }
+        h2{
+            text-align: center;
+            padding-bottom: 0;
+            font-weight: bold;
+        }
+        p{
+            font-size: 14px;
+        }
+        h1{
+            font-size: 22px;
+            color: whitesmoke;
+            margin-left: 8px;
+            margin-bottom: 100px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="parent">
+        <div class="clock-container">
+            <h3>MY DIGITAL WATCH</h3>
+            <div class="clock-items">
+                <section id="tempo">
+                    <h2 id="hours">00</h2><p>Hours</p>
+                </section>
+                <section id="temp">
+                    <h2 id="minutes">00</h2><p>Minutes</p>
+                </section>
+                <section id="temp">
+                    <h2 id="seconds">00</h2><p>Seconds</p>
+                </section>
+                <h1 id="period">PM</h1>
+            </div>
+        </div>
+    </div>
+</body>
+
+<script>
+    // store all html in js
+    let hourDiv = document.getElementById("hours");
+    let minutesDiv = document.getElementById("minutes");
+    let secondsDiv = document.getElementById("seconds");
+
+    const updateTime = () => {
+        let currenttime = new Date();
+        let currenthour = currenttime.getHours();
+        let currentminute = currenttime.getMinutes();
+        let currentseconds = currenttime.getSeconds();
+
+        hourDiv.textContent = currenthour;
+        minutesDiv.textContent = currentminute;
+        secondsDiv.textContent = currentseconds;
+        setTimeout(() => {
+            updateTime()
+        }, 1000)
+    };
+    updateTime()
+
+    function flipPeriod() {
+        // const now = new Date();
+        // const hours = now.getHours();
+
+        const currentPeriod = currenthour >= 12 ? "PM" : "AM";
+        const flippedPeriod = currentPeriod ==="AM" ? "PM" : "AM";
+        
+        document.getElementById("period").textContent = flippedPeriod;
+
+    };
+    setInterval(flipPeriod, 1000);
+    flipPeriod();
+</script>
+
+</html>

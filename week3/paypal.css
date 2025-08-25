@@ -1,0 +1,15 @@
+*{
+    margin: 0;
+}
+.personal:hover > .drops{
+    display: block;
+}
+.drops{
+    background: #202090;
+    color: #fff;
+    display: none;
+    position: relative;
+    bottom: 50px;
+    border: 2px solid #fff;
+    box-shadow: 0 0 10px #000;
+}

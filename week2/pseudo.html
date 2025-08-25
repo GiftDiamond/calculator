@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+    <style>
+        *{
+            margin: 0;
+        }
+        .navs{
+            background: white;
+            display: inline-flex;
+            width: 100%;
+            padding: 5px;
+            position: fixed;
+        }
+        .nav-links ul{
+            display: inline-flex;
+            list-style-type: none;
+            font-family: monospace;
+        }
+        .nav-links ul li:hover{
+            background: black;
+            color: white;
+            cursor: pointer;
+            transition: .7s;
+            transform: rotate(20deg);
+            box-shadow: 0 0 30px blue;
+        }
+        .nav-links ul li{
+            padding: 0 15px;
+            font-family: bold;
+        }
+        .nav-links{
+            position: relative;
+            left: 550px;
+        }
+        .nav-links button{
+            background: green;
+            border: none;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 7px;
+        }
+        #logger:hover{
+            box-shadow: none;
+        }
+    </style>
+</head>
+<body>
+    <!-- parent container -->
+     <div class="parent">
+        <div class="navs">
+          <div class="logo">
+            <h3 style="color: green; margin-left: 5px;">KEEV</h3>
+          </div> 
+           <!-- div for nav links -->
+            <div class="nav-links">
+                <ul>
+                    <li>Home</li>
+                    <li>Services</li>
+                    <li>About Us</li>
+                    <li>Blogs</li>
+                    <li>Agents</li>
+                    <li>Contact Us</li>
+                    <li id="logger"><button>Log In</button></li>
+                </ul>
+            </div>
+        </div>
+     </div>
+</body>
+</html>

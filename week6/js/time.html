@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Javascript </h2>
+</body>
+
+<script>
+    // create a program that greets users according to time
+    let Time = new Date();
+    let hours = Time.getHours();
+    let minute = Time.getMinutes();
+    let seconds = Time.getSeconds();
+    console.log(`The Time now is ${hours}: ${minute}: ${seconds}`);
+
+    if (hours >=5 && hours < 12) {
+        alert (`Good Morning`)
+    } else if (hours >=12 && hours , 17) {
+        alert (`Good Afternoon`)
+    } else {
+        alert ("Good Evening")
+    }
+
+
+
+    // function greetUser() {
+    //     let name = prompt("What is your name?");
+    //     let now = new Date();
+    //     let hours = now.getHours();
+
+    //     if (hours < 12) {
+    //         alert(`Good Morning, ${name}!`);
+    //     } else if (hours < 17) {
+    //         alert(`Good Afternoon, ${name}!`);
+    //     } else {
+    //         alert(`Good Evening, ${name}!`);
+    //     }
+    // }
+
+    // greetUser();
+</script>
+</html>

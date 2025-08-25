@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+</head>
+<body>
+    <!-- Parent container -->
+     <div>
+        <!-- form container -->
+         <div>
+            <h2>Sign Up</h2>
+            <form action="mailto:giftonyegbule56@gmail.com" method="get">
+                <div>
+                    <button>1</button> <span>Your Basic Info</span>
+                </div>
+                <!-- Name Input -->
+                 <div>
+                    <Label for="name">Name:</Label>
+                    <input type="text" id="name" placeholder="Enter Your Name" required>
+                 </div>
+                 <!-- Email Input -->
+                  <div>
+                    <label for="Email">Email</label>
+                    <input type="email" id="email" placeholder="Enter Your Email" required>
+                  </div>
+                  <!-- Password Input -->
+                   <div>
+                    <label for="Password">Password</label>
+                   <input type="password" id="password" placeholder="Enter Your Password" required>
+                   </div>
+                   <!-- Age -->
+                   <div>
+                    <label for="age">Age</label>
+                    <!-- under 13 -->
+                    <div>
+                    <span id="User-age">Under 13</span>
+                    <input type="radio" id="User-age" name="age">
+                   </div> 
+                   <!-- over 13 -->
+                   <div>
+                    <span id="User-age">Over 13</span>
+                    <input type="radio" id="User-age" name="age">
+                   </div>
+                   </div>
+                   <!-- profile section -->
+                    <button>2</button> <span>Your Profile</span>
+                    <!-- div for bio -->
+                     <div>
+                        <label for="bio">Bio:</label><br>
+                        <textarea placeholder="About Yourself" required>
+                            
+                        </textarea>
+                     </div>
+
+                     <!-- div for job role -->
+                      <div>
+                        <label for="role">Job Role</label><br>
+                        <select>
+                            <option value="">Front-end Developer</option>
+                            <option value="">UI/UX</option>
+                            <option value="">Cyber security</option>
+                            <option selected value="">Digital Marketing</option>
+                            <option value="">Data Analytics</option>
+                        </select>
+                      </div>
+                      <!-- div for interests -->
+                       <div>
+                        <label for="interests">Interests</label>
+                        <div>
+                            <input type="checkbox" id="check">
+                            <label for="check">Development</label>
+                        </div>
+                        <div>
+                            <input type="checkbox" id="check2">
+                            <label for="check2">Design</label>
+                        </div>
+                        <div>
+                            <input type="checkbox" id="check3">
+                            <label for="check3">Business</label>
+                        </div>
+                       </div>
+                       <!-- Sign up button -->
+                        <div>
+                            <button type="submit">Sign Up</button>
+                        </div>
+            </form>
+         </div>
+     </div>
+</body>
+</html>

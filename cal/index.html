@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .parent {
+            display: grid;
+            place-content: center;
+            min-height: 100vh;
+
+        }
+
+        .calculatorbody {
+            background: hsl(0, 1%, 67%);
+            border: blue;
+            border-radius: 10px;
+        }
+
+        /* .input{
+            height: 400px;
+        } */
+        .input {
+            width: 300px;
+            height: 200px;
+            border: none;
+            margin-left: 7px;
+            font-size: 2rem;
+            text-align: right;
+            background: white;
+        }
+
+        .input input {
+            width: 300px;
+            border: none;
+            margin-top: 30px;
+        }
+
+        .input input,
+        p {
+            font-size: 2rem;
+            text-align: right;
+        }
+
+        .calculatorcontainer {
+            padding: 15px 20px;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 10px;
+        }
+
+        .calculatorcontainer button {
+            padding: 10px;
+            background: white;
+            border: none;
+            font-size: 2rem;
+        }
+
+        .operator {
+            color: orange;
+        }
+
+        .equal button {
+            background: orange;
+        }
+
+        .equal {
+            /* border-radius: 50px; */
+            background: orange;
+            color: white;
+        }
+
+        h2 {
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="parent">
+        <div class="calculatorbody">
+            <h2>Calculator</h2>
+            <div class="input">
+                <input type="text" readonly id="input">
+                <p id="view" style="text-align: right;"></p>
+            </div>
+            <div class="calculatorcontainer">
+                <button class="operator">AC</button>
+                <button class="operator">X</button>
+                <button class="operator">%</button>
+                <button class="operator">/</button>
+                <button class="number">7</button>
+                <button class="number">8</button>
+                <button class="number">9</button>
+                <button class="operator">*</button>
+                <button class="number">4</button>
+                <button class="number">5</button>
+                <button class="number">6</button>
+                <button class="operator">-</button>
+                <button class="number">1</button>
+                <button class="number">2</button>
+                <button class="number">3</button>
+                <button class="operator">+</button>
+                <button class="rotate">--</button>
+                <button class="number">0</button>
+                <button class="number">.</button>
+                <button class="equal" style="background: orange; border-radius: 50px;">=</button>
+            </div>
+        </div>
+    </div>
+</body>
+<script>
+    const cal = document.querySelectorAll('.calculatorcontainer button'); // to store buttons
+    console.log(cal);
+    let inputdata = document.getElementById("input"); // to s6ore input
+    let preView = document.getElementById('view');
+    // loop through the buttons
+    cal.forEach((btn) => {
+        btn.addEventListener("click", () => {
+            let buttonContent = btn.textContent; // store each button content
+            // alert(buttonContent);
+            if (buttonContent === "AC") {
+                clearData()
+            } else if (buttonContent === "=") {
+                Evaluate()
+            } else if (buttonContent === "X") {
+                clearOne()
+            }
+            else {
+                appendValue(buttonContent)
+            }
+        })
+    });
+
+    // function to clear data in input
+    const clearData = () => {
+        inputdata.value = ""
+    }
+
+    // function to append value to the input - to show contents on input
+    const appendValue = (buttonContent) => {
+        // let inputvalue = inputdata.value;
+        inputdata.value += buttonContent;
+    };
+
+    // run calculation
+    const Evaluate = () => {
+        let inputValue = inputdata.value;
+        inputValue = inputValue.replace(/%/g, "/100");
+        try {
+            preView.innerHTML = eval(inputValue);
+        } catch (e) {
+            inputdata.value = "error";
+            inputdata.style.color = 'red';
+            setTimeout(() => {
+                inputdata.value = "";
+                inputdata.style.color = "black"
+            }, 2000)
+        }
+        // inputdata.value = eval(inputValue)
+    };
+
+    // clear from left
+    const clearOne = () => {
+        let inputData = inputdata.value;
+        inputdata.value = inputData.slice(0, -1);
+    }
+</script>
+
+</html>

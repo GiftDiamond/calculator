@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            box-sizing: border-box;
+                                    overflow-x: none;
+
+        }
+        .parent{
+            padding: 5px 30px;
+        }
+        .container {
+            padding: 5px 20px;
+
+        }
+
+        .logo {
+            margin: 20px;
+        }
+
+        .image {
+            display: grid;
+            gap: 40px;
+            grid-template-columns: repeat(3, 1fr);
+        }
+        .image div img{
+            overflow-x: none;
+        }
+        .deal{
+            grid-column-start: 1;
+            grid-row-start: 1;
+        }
+        .jar{
+            /* grid-column-start: 2;
+            grid-row-start: 4;
+            grid-row-end: 4;
+            grid-column: 2; */
+            grid-row-start: 2;
+            grid-row-end: 4;
+
+        }
+        .jump{
+            grid-row-start: 5;
+            grid-column: 1;
+        }
+        .gel{
+            grid-row-start: 5;
+            grid-column: 2;
+        }
+        .rat{
+            grid-row-start: 6;
+            grid-column: 1;
+        }
+        .lap{
+            grid-row-start: 6;
+            grid-column: 2;
+        }
+        .frank{
+           text-align: center;
+           color: white;
+        }
+        .car:hover{
+            font-weight: bold;
+            border: 1px solid #ccc;
+            transition: .7s;
+        }
+        .animal:hover{
+            font-weight: bold;
+            border: 1px solid #ccc;
+            transition: .7s;
+        }
+        .home:hover{
+            font-weight: bold;
+            border: 1px solid #ccc;
+            transition: .7s;
+        }
+        .house:hover{
+            font-weight: bold;
+            border: 1px solid #ccc;
+            transition: .7s;
+        }
+        @media screen and (min-width: 0) and (max-width: 700px) {
+            .image{
+                grid-template-columns: auto;
+            }
+            .image img{
+                width: 100%;
+            }
+        }
+        @media screen and (min-width: 700px) and (max-width: 1030px) {
+            .image{
+                grid-template-columns: auto auto;
+            }
+            .image img{
+                width: 100%;
+                overflow-x: hidden;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="parent">
+        <div class="container">
+            <div class="logo">
+                <h2>Travels</h2>
+            </div>
+            <div class="frank">
+                <a href="houses.html"><button class="house"   style="margin: 40px; width: 150px; height: 40px; color: black;">house</button></a>
+            <a href="cars.html"  style="margin: 40px; width: 150px; height: 40px; color: black; border-radius: 8px;"><button class="car"   style="margin: 40px; width: 150px; height: 40px; color: black;">car</button></a>
+            <a href="animals.html"><button class="animal"    style="margin: 40px; width: 150px; height: 40px; color:black; ">animal</button></a>
+            <a href="travels.html"><button class="home"  style="margin: 40px; width: 150px; height: 40px;">Travels</button></a>
+            </div>
+            <div class="image">
+                <img src="https://images.unsplash.com/photo-1751573375355-867c3255ff30?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHx0b3BpYy1mZWVkfDR8aG1lbnZRaFVteE18fGVufDB8fHx8fA%3D%3D"
+                    alt="" class="deal">
+                <img src="https://images.unsplash.com/photo-1752668316094-9fb63287be0c?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHx0b3BpYy1mZWVkfDV8aG1lbnZRaFVteE18fGVufDB8fHx8fA%3D%3D"
+                    alt="">
+                <img src="https://images.unsplash.com/photo-1753631892469-54ae3e02811d?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHx0b3BpYy1mZWVkfDN8aG1lbnZRaFVteE18fGVufDB8fHx8fA%3D%3D"
+                    alt="" class="jar">
+                <img src="https://images.unsplash.com/photo-1751573375591-66bd0ec12a17?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHx0b3BpYy1mZWVkfDd8aG1lbnZRaFVteE18fGVufDB8fHx8fA%3D%3D"
+                    alt="" class="jump">
+                <img src="https://plus.unsplash.com/premium_photo-1753524035541-f366f6bcdf99?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHx0b3BpYy1mZWVkfDF8aG1lbnZRaFVteE18fGVufDB8fHx8fA%3D%3D"
+                    alt="" class="gel">
+                <img src="https://images.unsplash.com/photo-1752668316094-9fb63287be0c?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHx0b3BpYy1mZWVkfDV8aG1lbnZRaFVteE18fGVufDB8fHx8fA%3D%3D"
+                    alt="" class="rat">
+                <img src="https://images.unsplash.com/photo-1753622368831-17d5e91f430f?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHx0b3BpYy1mZWVkfDl8aG1lbnZRaFVteE18fGVufDB8fHx8fA%3D%3D"
+                    alt="" class="lap">
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

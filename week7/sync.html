@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h2 id="header">SYNC</h2>
+</body>
+
+<script>
+    let you = 'man';
+    let place = 'london';
+    let num = 23;
+
+    // setTimeout is used to declare a synchronous 
+    setTimeout(() => {
+        console.log(`london`)
+    }, 5000)
+    let age = 27;
+    console.log(num);
+    console.log(you);
+
+    // callback function
+    const checkName = () => {
+        let checkNet = navigator.onLine;
+        if (!checkNet) {
+            alert('user is offline')
+        }else{
+            alert('user is online')
+        }
+    };
+    document.addEventListener("DOMContentLoaded", checkName); // callback function
+
+    document.getElementById("header").addEventListener("click", () => {
+        alert("hello i am a header")
+    })
+</script>
+
+</html>

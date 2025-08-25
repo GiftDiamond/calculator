@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 10px;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .container{
+            display: flex;
+        }
+        .logo{
+            margin-top: none;
+        }
+        .menu{
+            margin: 0 300px;
+            display: none;
+            font-size: 20px;
+            margin-top: 15px;
+        }
+        .navs ul{
+            display: inline-flex;
+            margin-left: 800px;
+        }
+        .navs ul li{
+            list-style-type: none;
+            /* margin-left: 350px; */
+            padding: 0 20px;
+        }
+        @media screen and (min-width: 0) and (max-width: 700px) {
+            .menu{
+                display: block;
+            }
+            .navs{
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="parent">
+        <div class="container">
+            <div class="logo">
+                <h2>KEEV</h2>
+            </div>
+            <div class="menu">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+            <div class="navs">
+                <ul>
+                    <li>Home</li>
+                    <li>About</li>
+                    <li>Services</li>
+                    <li>Contact</li>
+                    <li>Help</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <script src="https://kit.fontawesome.com/c29ee5d757.js" crossorigin="anonymous"></script>
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 15px;
+            padding: o;
+            box-sizing: border-box;
+            letter-spacing: normal;
+        }
+        h3{
+            margin: 40px;
+        }
+        .parent{
+            background: linear-gradient(rgba(50, 50, 50, 0.9), rgba(50, 50, 50, 0.8)),url(/week1/images/20240302_101945\ \(1\).jpg) no-repeat center center/cover;
+            
+        }
+        .highlight{
+            border-radius: 17px;
+            padding: 10px;
+            background: rgba(190, 191, 192, 0.61);
+            border: none;
+            outline: none;
+            width: 100%;
+        }
+        input{
+            background: rgb(73, 109, 219);
+            width: none;
+        }
+        .submit{
+            background: rgb(73, 109, 219);
+            border-radius: 17px;
+            padding: 10px 0;
+            border: none;
+            outline: none;
+            width: 100%;
+            color: white;
+        }
+        h5{
+            text-align: center;
+            color: grey;
+        }
+    </style>
+</head>
+<body>
+    <!-- Parent container -->
+     <div class="parent">
+        <!-- form heading -->
+         <d>
+            <h3 style="color: white;">SIGN IN</h3>
+            <form action="mailtogiftonyegbule56@gmail.com" method="get">
+                <div>
+                    <!-- username input -->
+                     <label for="username" style="color: grey; font-size: 10px;">USERNAME</label><br>
+                     <input class="highlight" type="text" id="username" required>
+                </div>
+                <!-- passworf input -->
+                 <div>
+                 <label for="password" style="color: grey; font-size: 10px;">PASSWORD</label><br>
+                 <input class="highlight" type="password" id="password" required>
+                 </div>
+                 <!-- keep me signed in checkbox -->
+                  <div>
+                    <input type="checkbox" id="check">
+                    <label style="color: white;" for="keep me signed in">Keep me Signed in</label>
+                  </div>
+                  <!-- sign in button -->
+                   <div>
+                    <button class="submit" type="submit">SIGN IN</button>
+                   </div>
+            </form>
+             <hr>
+             <p>Forgot Password?</p>
+         </div>
+     </div>
+</body>
+</html>

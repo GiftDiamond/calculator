@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h2>Javascript variable</h2>
+</body>
+
+<script>
+    // store a user name using var method
+    var myName = "Gift";
+    console.log(myName)
+    // store a number using let
+    let myNumber = 39;
+    console.log(myNumber)
+    // store an address using const
+    const address = "Plot 75";
+    console.log(address)
+
+    var me = 45;
+    console.log(me)
+    let bear = 60;
+    console.log(bear)
+    const place = 1;
+    console.log(place)
+
+    // superiority of the const variable
+    // const myData = 414;
+    // myData = 32;
+    // console.log(myData)
+
+    let firstNum = 40;
+    let secNum = 70;
+    let thirdNum = 90;
+    let fourthNum = 99;
+    console.log(firstNum + secNum + thirdNum + fourthNum)
+
+    let ranNum = 99;
+    let newNum = 70;
+    const answer = ranNum - newNum;
+    console.log(answer)
+
+    // create a program that greets users according to their country
+    // first step - create a variable to hold the data - location
+    let acceptLocation = "Canada";
+    let secondLocation = "Egypt";
+    // sec step - write a logic to greet based on their location
+    let usersQuestion = prompt("where are you from?", acceptLocation);
+    if (!usersQuestion) {
+        alert("User cancelled operation")
+    }
+    else if (usersQuestion !== acceptLocation.toLocaleLowerCase() && usersQuestion !== acceptLocation
+        && usersQuestion !== secondLocation.toLocaleLowerCase() && usersQuestion !== secondLocation) {
+        // invent a concatanation method
+        // use a template method
+        alert(`Your country is not allowed ${usersQuestion} is not accepted`)
+    }
+    else {
+        alert("Welcome")
+    }
+</script>
+
+</html>

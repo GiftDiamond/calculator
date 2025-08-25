@@ -1,0 +1,53 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.parent{
+    background: linear-gradient(rgb(50, 50, 140, 0.5), rgb(50, 50, 140, 0.9)), url(/week1/images/1711729051417.jpg) no-repeat center/cover;
+    height: 700px;
+}
+.form{
+    color: white;
+    padding-top: 100px;
+    padding-left: 50px;
+}
+h2{
+    display: inline-flex;
+    padding-right: 15px;
+}
+a{
+    color: white;
+}
+.username, .password, .remember{
+    margin: 20px 0;
+}
+.username label, .password label{
+    text-transform: uppercase;
+}
+.username input, .password input{
+    padding: 10px 5px;
+    width: 300px;
+    border-radius: 30px;
+    border: none;
+    outline: none;
+    margin: 5px 0;
+    background: #ccc;
+    opacity: .3;
+}
+.submit button{
+    width: 300px;
+    border-radius: 30px;
+    background: rgb(34, 34, 222);
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    border: none;
+}
+.forgot p{
+    position: relative;
+    left: 60px;
+    /* color: white; */
+}

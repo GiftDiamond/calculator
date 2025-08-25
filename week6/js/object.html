@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Object of a user</h2>
+</body>
+
+<script>
+    // declaring an object using the object literal notation
+    const userInfo = {
+        name: "Gift",
+        address: "plot 7",
+        color: "black",
+        age: 23,
+        country: 'canada',
+    }
+    console.log(userInfo);
+    // retrieve a javascript object property
+    let newdata = userInfo.address;
+    let extract = userInfo.country;
+    console.log(newdata, extract);
+
+
+    // using object constructor
+    const laptop = new Object(); 
+    laptop.brand = "HP Elitebook";
+    laptop.OS = "Windows";
+    laptop.color = "black";
+    console.log(laptop);
+    // adding properties to the object constructor
+    laptop.brand = "HP Elitebook";
+    // console.log(laptop);
+</script>
+</html>

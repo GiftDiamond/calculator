@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .head{
+            display: flex;
+            margin: 10px 0;
+        }
+        .logo{
+            margin: 0 30px;
+        }
+        .menu{
+            margin-top: 8px;
+            margin-left: 30px;
+            display: none;
+        }
+        .navs{
+            display: inline-flex;
+            margin-top: 8px;
+        }
+        .person{
+            margin: 0 500px;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+        button{
+            border-radius: 20px;
+        }
+        .log{
+            padding: 5px 30px;
+            margin-right: 10px;
+            border: 3px solid blue;
+            color: blue;
+            background: white;
+        }
+        .sign{
+            padding: 5px 25px;
+            background: blue;
+            color: white;
+            border: none;
+        }
+        @media  screen and (min-width: 0) and (max-width: 700px) {
+            .menu{
+                display: block;
+                margin-right: 20px;
+                
+            }
+            .menu button{
+                border: 3px solid blue;
+                color: blue;
+                background: white;
+                padding-left: 60px;
+                padding-right: 20px;
+                padding-top: 10px;
+                padding-bottom: 10px;
+            }
+            .logo{
+                text-align: center;
+                margin: 0 auto;
+            }
+            .person{
+                display: none;
+            }
+            .sign{
+                display: none;
+            }
+            .log{
+                padding: 3px 25px;
+                margin-left: 230px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="parent">
+        <div class="container">
+            <div class="head">
+                <div class="menu">
+                    <button><i class="fa-solid fa-bars"></i>Menu</button>
+                </div>
+                <div class="logo">
+                    <img src="/week2/images/Logo.jpg" alt="" width="50px" height="50px">
+                </div>
+                <div class="navs">
+                    <section class="person">PERSONAL</section>
+                    <button class="log">Log In</button>
+                    <button class="sign">Sign Up</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="https://kit.fontawesome.com/c29ee5d757.js" crossorigin="anonymous"></script>
+</body>
+</html>

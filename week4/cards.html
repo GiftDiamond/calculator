@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .container {
+            background: #faf9f9;
+            padding: 10px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 15px;
+            padding: 20px 0;
+        }
+
+        .cards>div {
+            text-align: center;
+            background: white;
+            border-radius: 5px;
+            padding: 20px 10px;
+            border: 1px solid #ccc;
+            box-shadow: 0 0 10px #ccc;
+        }
+
+        .cards>div i,
+        .cards>div h2 {
+            margin: 15px 0;
+        }
+
+        .cards>div i {
+            font-size: 20px;
+            background: #faf9f9;
+            padding: 20px;
+            border-radius: 50%;
+        }
+
+        /* media query for mobile */
+        @media screen and (min-width: 0) and (max-width: 700px) {
+            .cards {
+                grid-template-columns: auto;
+            }
+        }
+
+        /* media query for ipads */
+        @media screen and (min-width: 700px) and (max-width: 820px) {
+            .cards {
+                grid-template-columns: auto auto;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="cards">
+            <div>
+                <i class="fa-solid fa-desktop"></i>
+                <h2>Web Design</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                    Maiores aliquid sunt nam perspiciatis vero praesentium a at fuga,
+                    labore dolorum nobis doloremque voluptatem qui autem commodi corrupti eveniet. Ut, laborum?
+                </p>
+            </div>
+            <div>
+                <i class="fa-solid fa-desktop"></i>
+                <h2>Web Design</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                    Maiores aliquid sunt nam perspiciatis vero praesentium a at fuga,
+                    labore dolorum nobis doloremque voluptatem qui autem commodi corrupti eveniet. Ut, laborum?
+                </p>
+            </div>
+            <div>
+                <i class="fa-solid fa-desktop"></i>
+                <h2>Web Design</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                    Maiores aliquid sunt nam perspiciatis vero praesentium a at fuga,
+                    labore dolorum nobis doloremque voluptatem qui autem commodi corrupti eveniet. Ut, laborum?
+                </p>
+            </div>
+            <div>
+                <i class="fa-solid fa-desktop"></i>
+                <h2>Web Design</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                    Maiores aliquid sunt nam perspiciatis vero praesentium a at fuga,
+                    labore dolorum nobis doloremque voluptatem qui autem commodi corrupti eveniet. Ut, laborum?
+                </p>
+            </div>
+            <div>
+                <i class="fa-solid fa-desktop"></i>
+                <h2>Web Design</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                    Maiores aliquid sunt nam perspiciatis vero praesentium a at fuga,
+                    labore dolorum nobis doloremque voluptatem qui autem commodi corrupti eveniet. Ut, laborum?
+                </p>
+            </div>
+            <div>
+                <i class="fa-solid fa-desktop"></i>
+                <h2>Web Design</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                    Maiores aliquid sunt nam perspiciatis vero praesentium a at fuga,
+                    labore dolorum nobis doloremque voluptatem qui autem commodi corrupti eveniet. Ut, laborum?
+                </p>
+            </div>
+            <div>
+                <i class="fa-solid fa-desktop"></i>
+                <h2>Web Design</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                    Maiores aliquid sunt nam perspiciatis vero praesentium a at fuga,
+                    labore dolorum nobis doloremque voluptatem qui autem commodi corrupti eveniet. Ut, laborum?
+                </p>
+            </div>
+        </div>
+    </div>
+    <script src="https://kit.fontawesome.com/c29ee5d757.js" crossorigin="anonymous"></script>
+</body>
+
+</html>
